@@ -1,0 +1,7 @@
+{
+  "name": "sofia-ai: Personal AI Assistant",
+  "description": "A personal AI assistant named sofia-ai, designed for conversational voice and text interactions, file analysis, and image generation, with a warm and supportive personality.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
